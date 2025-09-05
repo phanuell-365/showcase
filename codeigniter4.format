@@ -1,0 +1,13 @@
+[CI4]
+# The regular expression to match timestamp part of CodeIgniter 4 logs
+ts=^\[([\d-]+ [\d:]+)\]
+
+# The regular expression to match log level
+level=\[(DEBUG|INFO|ERROR|CRITICAL)\]
+
+# Message is everything after the level until the end of line
+msg=\] (.+)$
+
+# Define which regex groups to extract
+time_format=yyyy-MM-dd HH:mm:ss
+levels=DEBUG:debug,INFO:info,ERROR:error,CRITICAL:error
